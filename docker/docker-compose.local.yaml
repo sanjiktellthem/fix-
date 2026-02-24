@@ -1,0 +1,13 @@
+services:
+  # Build local images from this repo (instead of pulling prebuilt ones).
+  wren-ai-service:
+    build:
+      context: ../wren-ai-service
+      dockerfile: docker/Dockerfile
+    image: wren-ai-service:local
+
+  wren-ui:
+    build:
+      context: ../wren-ui
+      dockerfile: Dockerfile
+    image: wren-ui:local

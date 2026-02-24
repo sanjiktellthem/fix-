@@ -1,0 +1,6 @@
+services:
+  wren-ui:
+    build:
+      context: ../wren-ui
+      dockerfile: Dockerfile
+    image: wren-ui-local:dev
